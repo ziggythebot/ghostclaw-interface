@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GhostClaw | How You Work With It</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, system-ui, sans-serif;
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        .content {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 96px);
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        h2 {
+            font-size: clamp(32px, 6vw, 64px);
+            font-weight: 600;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: clamp(18px, 2.5vw, 24px);
+            line-height: 1.6;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .red {
+            color: #E31A22;
+        }
+
+        .video-container {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .video-container img {
+            max-width: 100%;
+            border: 2px solid #E31A22;
+            border-radius: 8px;
+        }
+
+        .message-bubble {
+            background: #1a1a1a;
+            border-left: 4px solid #E31A22;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 4px;
+        }
+
+        .message-bubble h3 {
+            color: #E31A22;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .message-bubble p {
+            font-size: 20px;
+            color: #fff;
+            margin: 0;
+        }
+
+        .result {
+            background: #0a2a0a;
+            border-left: 4px solid #70E16F;
+            padding: 30px;
+            margin: 40px 0;
+            border-radius: 4px;
+        }
+
+        .result h3 {
+            color: #70E16F;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .result p {
+            font-size: 20px;
+            color: #fff;
+            margin: 0;
+        }
+
+        .philosophy {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .philosophy h2 {
+            color: #E31A22;
+            margin-bottom: 40px;
+        }
+
+        .steps {
+            display: grid;
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .step {
+            background: #1a1a1a;
+            padding: 40px;
+            border-radius: 8px;
+            border-left: 4px solid #E31A22;
+        }
+
+        .step-number {
+            font-size: 14px;
+            color: #E31A22;
+            font-weight: 600;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .step h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .step p {
+            font-size: 18px;
+            color: #aaa;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: #E31A22;
+            color: #fff;
+            padding: 20px 50px;
+            font-size: 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .cta a:hover {
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="section">
+        <div class="content">
+            <h1><span class="red">GhostClaw</span></h1>
+            <p style="font-size: 32px; color: #fff; margin-bottom: 40px;">How you work with it</p>
+            <p>No prompting. No hand-holding. No "I'd be happy to help."</p>
+            <p>Just tell it what you want. It ships.</p>
+        </div>
+    </div>
+
+    <!-- THE FLOW -->
+    <div class="section" style="background: #0a0a0a;">
+        <div class="content">
+            <h2>The flow</h2>
+
+            <div class="message-bubble">
+                <h3>You</h3>
+                <p>Build me a landing page for my SaaS product</p>
+            </div>
+
+            <div class="result">
+                <h3>Agent</h3>
+                <p>✓ Deployed: yoursite.vercel.app</p>
+            </div>
+
+            <p style="margin-top: 40px;">That's it. No asking "would you like me to..." — it just builds and ships.</p>
+        </div>
+    </div>
+
+    <!-- ITERATE -->
+    <div class="section">
+        <div class="content">
+            <h2>Iterate instantly</h2>
+
+            <div class="message-bubble">
+                <h3>You</h3>
+                <p>Add a pricing page</p>
+            </div>
+
+            <div class="result">
+                <h3>Agent (2 minutes later)</h3>
+                <p>✓ Pushed & deployed</p>
+            </div>
+
+            <p style="margin-top: 40px;">No context switching. No copy-paste. It knows what you built, updates it, ships it.</p>
+        </div>
+    </div>
+
+    <!-- PARALLEL -->
+    <div class="section" style="background: #0a0a0a;">
+        <div class="content">
+            <h2>Parallel execution</h2>
+
+            <div class="message-bubble">
+                <h3>You</h3>
+                <p>Ship these 4 videos to TikTok</p>
+            </div>
+
+            <div class="result">
+                <h3>Agent</h3>
+                <p>Converting 4 videos in parallel...<br>
+                ✓ All ready: ~/Desktop/tiktok-videos/</p>
+            </div>
+
+            <p style="margin-top: 40px;">It handles the complexity. Converts formats, optimizes, outputs where you need it.</p>
+        </div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <div class="section">
+        <div class="content">
+            <h2>How it works</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01 — Message</div>
+                    <h3>Send via WhatsApp or Telegram</h3>
+                    <p>Text, voice notes, screenshots. Whatever's natural.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02 — Agent reads</div>
+                    <h3>Claude processes in full context</h3>
+                    <p>Reads your files, checks your repos, understands what you're building.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03 — Agent ships</div>
+                    <h3>Code → GitHub → Vercel → Done</h3>
+                    <p>Writes files, commits, pushes, deploys. All autonomous.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04 — Result back</div>
+                    <h3>URL or files delivered</h3>
+                    <p>Live link, local files, or both. Ready to use.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHILOSOPHY -->
+    <div class="section philosophy" style="background: #0a0a0a;">
+        <div class="content">
+            <h2><span class="red">No asking permission.</span><br>Just shipping.</h2>
+            <p style="font-size: 28px; color: #fff; max-width: 700px; margin: 0 auto;">This isn't a chatbot. It's an agent that builds while you sleep. Trust it. Review after. Iterate from there.</p>
+        </div>
+    </div>
+
+    <!-- THE VISUALIZATION -->
+    <div class="section">
+        <div class="content">
+            <h2>Watch the flow</h2>
+            <div class="video-container">
+                <img src="ghostclaw-interface.gif" alt="GhostClaw Interface Flow">
+            </div>
+            <p style="text-align: center; margin-top: 20px;">75 seconds showing the full interaction pattern</p>
+        </div>
+    </div>
+
+    <!-- WHAT IT CAN DO -->
+    <div class="section" style="background: #0a0a0a;">
+        <div class="content">
+            <h2>What it can do</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <h3>Build & Deploy</h3>
+                    <p>Websites, landing pages, apps. GitHub → Vercel pipeline fully automated.</p>
+                </div>
+
+                <div class="step">
+                    <h3>Research & Analyze</h3>
+                    <p>Web search, data extraction, competitive intelligence. Returns structured insights.</p>
+                </div>
+
+                <div class="step">
+                    <h3>Process Media</h3>
+                    <p>Convert videos, resize images, optimize files. Outputs ready to use.</p>
+                </div>
+
+                <div class="step">
+                    <h3>Schedule Tasks</h3>
+                    <p>Morning briefings, health checks, recurring work. Runs autonomously.</p>
+                </div>
+
+                <div class="step">
+                    <h3>Remember Everything</h3>
+                    <p>Full conversation history, project context, your preferences. Continuous memory.</p>
+                </div>
+
+                <div class="step">
+                    <h3>Multi-Agent Teams</h3>
+                    <p>Spawn sub-agents for parallel work. Coordinate, delegate, ship faster.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- THE DIFFERENCE -->
+    <div class="section">
+        <div class="content">
+            <h2>The difference</h2>
+            <p style="font-size: 24px; color: #fff; margin-bottom: 40px;">Most AI:</p>
+            <p>"I'd be happy to help you build that! Here's the code you can copy-paste..."</p>
+
+            <p style="font-size: 24px; color: #E31A22; margin-top: 60px; margin-bottom: 40px;">GhostClaw:</p>
+            <p>"✓ Deployed: yoursite.vercel.app"</p>
+
+            <p style="margin-top: 60px; font-size: 20px; color: #fff;">You still do the creative thinking. Strategy. Direction. Vision.</p>
+            <p style="font-size: 20px; color: #fff;">The agent handles execution. Building. Deploying. Shipping.</p>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="section cta" style="background: #0a0a0a;">
+        <div class="content">
+            <h2 style="margin-bottom: 40px;">Ready to ship?</h2>
+            <a href="https://github.com/ziggythebot/ghostclaw">Install GhostClaw</a>
+            <p style="margin-top: 40px; font-size: 18px; color: #666;">Open source. Runs on your Mac mini. Full control.</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>Built with GhostClaw | <a href="https://process-experiments-one.vercel.app" style="color: #E31A22; text-decoration: none;">See more experiments</a></p>
+    </div>
+
+</body>
+</html>
